@@ -1,0 +1,27 @@
+.contact-section {
+  background: linear-gradient(135deg, #2c3e50, #34495e); /* تدرج أنيق */
+  color: #ffffff;
+}
+
+.contact-section i {
+  color: #ffffff;
+  transition: color 0.3s;
+}
+
+.contact-section a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.contact-section a:hover {
+  color: #f1c40f; /* لون عند التحريك */
+}
+
+.contact-section .icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0;
+}
